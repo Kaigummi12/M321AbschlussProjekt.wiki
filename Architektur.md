@@ -4,6 +4,7 @@
 Projektdefinition Das Ziel des Projekts ist es, einen bestehenden Monolithen in mehrere Microservices umzuwandeln. Als Grundlage dient ein Online-Shop. Die einzelnen Funktionen, wie z. B. Warenkorb, Kundenverwaltung oder Bestellprozess, sollen als eigenständige Services umgesetzt werden. Dadurch werden die Komponenten unabhängig, skalierbar und besser wartbar.
 
 ## Architektur
+(DER USER SERVICE FEHLT AUF DER SKIZZE)
 ### Skizze
 ![image](https://github.com/user-attachments/assets/f2223fdc-afcd-415f-aee8-3aa2861ebc15)
 
