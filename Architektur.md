@@ -4,9 +4,8 @@
 Projektdefinition Das Ziel des Projekts ist es, einen bestehenden Monolithen in mehrere Microservices umzuwandeln. Als Grundlage dient ein Online-Shop. Die einzelnen Funktionen, wie z. B. Warenkorb, Kundenverwaltung oder Bestellprozess, sollen als eigenständige Services umgesetzt werden. Dadurch werden die Komponenten unabhängig, skalierbar und besser wartbar.
 
 ## Architektur
-(DER USER SERVICE FEHLT AUF DER SKIZZE)
 ### Skizze
-![image](https://github.com/user-attachments/assets/f2223fdc-afcd-415f-aee8-3aa2861ebc15)
+![image](https://github.com/user-attachments/assets/644c2342-d9ce-4833-8be0-fdc05e2c0ed4)
 
 ### Überlegungen
 Unsere Architektur ist folgendermassen aufgebaut. Der Einstiegspunkt ist das Gateway dieses leitet die Anfrage weiter über den Service Discovery zu den Services. Durch den Service Discovery kann sichergestellt werden das die Anfrage an den richtigen Service gesendet wird. Der Service Discovery dient als zentraler Ort an dem sich jeder Services der Microservice Architektur registrieren muss.
